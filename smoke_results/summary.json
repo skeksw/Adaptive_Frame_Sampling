@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-13T13:41:53",
+  "device": "cpu",
+  "hardware": "CPU",
+  "pretrained": false,
+  "smoke": true,
+  "epochs": 1,
+  "classes": [
+    "horizontal",
+    "vertical"
+  ],
+  "train": 12,
+  "validation": 4,
+  "test": 4,
+  "best": {
+    "method": "Random",
+    "frames": 4,
+    "val_f1": 0.3333333333333333,
+    "f1": 0.3333333333333333,
+    "accuracy": 0.5,
+    "precision": 0.25,
+    "recall": 0.5,
+    "top3": 1.0,
+    "latency_ms": 14.177549499976294,
+    "latency_p95_ms": 15.513810699997066,
+    "gpu_memory_mib": null,
+    "candidate_frames": 64.0,
+    "cnn_frames": 4.0,
+    "test_videos": 4
+  },
+  "choice": {
+    "method": "Random",
+    "frames": 4,
+    "val_f1": 0.3333333333333333,
+    "f1": 0.3333333333333333,
+    "accuracy": 0.5,
+    "precision": 0.25,
+    "recall": 0.5,
+    "top3": 1.0,
+    "latency_ms": 14.177549499976294,
+    "latency_p95_ms": 15.513810699997066,
+    "gpu_memory_mib": null,
+    "candidate_frames": 64.0,
+    "cnn_frames": 4.0,
+    "test_videos": 4
+  },
+  "confusions": {
+    "Uniform_4": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Uniform_8": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Uniform_16": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Uniform_32": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Uniform_64": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Random_4": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Random_8": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Random_16": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Random_32": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Random_64": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Motion_4": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Motion_8": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Motion_16": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Motion_32": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Motion_64": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Semantic_4": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Semantic_8": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Semantic_16": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Semantic_32": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "Semantic_64": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "torch": "2.10.0+cpu",
+  "opencv": "4.13.0",
+  "manifest": "/tmp/tmp2mzgds0w/manifest.csv"
+}
