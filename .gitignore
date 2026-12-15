@@ -1,10 +1,11 @@
+
 # Виртуальное окружение
 .venv/
 venv/
 env/
 
 # Кэш Python
-pycache/
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
@@ -25,11 +26,6 @@ howto100m*.csv
 *.pth
 *.ckpt
 *.onnx
-
-# Результаты экспериментов
-results/
-runs/
-checkpoints/
 
 # Кэш и временные файлы
 .cache/
