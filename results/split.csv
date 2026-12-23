@@ -1,161 +1,361 @@
 ﻿video_id,path,label,split
-FRdLoiwEhL4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FRdLoiwEhL4.mp4,Outdoor Recreation,train
-UZTjTx5YEoM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\UZTjTx5YEoM.mp4,Outdoor Recreation,validation
-i7_Mkp3GBGs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i7_Mkp3GBGs.mp4,Outdoor Recreation,train
-Zrghz19wmZM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Zrghz19wmZM.mp4,Outdoor Recreation,validation
-Wc4DIGv2oZc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Wc4DIGv2oZc.mp4,Outdoor Recreation,train
-FanD4rjb4Hg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FanD4rjb4Hg.mp4,Outdoor Recreation,train
-FQjo28DjJtM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FQjo28DjJtM.mp4,Outdoor Recreation,validation
-agvAuVVEgls,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\agvAuVVEgls.mp4,Outdoor Recreation,validation
-dwUJiYYSJOg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dwUJiYYSJOg.mp4,Outdoor Recreation,test
-C1U99bvvTHc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\C1U99bvvTHc.mp4,Outdoor Recreation,train
-vbUC5YxzrKk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\vbUC5YxzrKk.mp4,Outdoor Recreation,train
-1rGk13ICCMQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1rGk13ICCMQ.mp4,Outdoor Recreation,validation
-1sHamIesvrI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1sHamIesvrI.mp4,Outdoor Recreation,train
-WangGU3qu7g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WangGU3qu7g.mp4,Outdoor Recreation,test
-tFGVjdgFj94,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\tFGVjdgFj94.mp4,Outdoor Recreation,validation
-cq3WTpz03hw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cq3WTpz03hw.mp4,Outdoor Recreation,train
-zqpfhZn0Zwg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\zqpfhZn0Zwg.mp4,Outdoor Recreation,train
-EHZTgYasiCM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EHZTgYasiCM.mp4,Outdoor Recreation,test
-lU0R4Q9XwvA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\lU0R4Q9XwvA.mp4,Outdoor Recreation,train
-1Sx8zWQRoIA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1Sx8zWQRoIA.mp4,Outdoor Recreation,test
-cMlwsAlAVWY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cMlwsAlAVWY.mp4,Outdoor Recreation,test
-Qd2hiEFCRCM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Qd2hiEFCRCM.mp4,Outdoor Recreation,train
-X9ieA7n-JFk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\X9ieA7n-JFk.mp4,Outdoor Recreation,train
-TlF1GzkPQTY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TlF1GzkPQTY.mp4,Outdoor Recreation,train
-utfXFxLGQjg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\utfXFxLGQjg.mp4,Outdoor Recreation,test
-kLMEzMYj26Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\kLMEzMYj26Q.mp4,Outdoor Recreation,validation
-TNLHVHyNKRM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TNLHVHyNKRM.mp4,Outdoor Recreation,train
-Tf3yPC23HBw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Tf3yPC23HBw.mp4,Outdoor Recreation,validation
-y3F5Cw5Zaqs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\y3F5Cw5Zaqs.mp4,Outdoor Recreation,train
-aKmi0PN7LxM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aKmi0PN7LxM.mp4,Outdoor Recreation,train
-Y_1TZ4CkZA0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Y_1TZ4CkZA0.mp4,Outdoor Recreation,train
-STUOg6_zilM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\STUOg6_zilM.mp4,Outdoor Recreation,train
-eFY2Wp5WuM0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eFY2Wp5WuM0.mp4,Outdoor Recreation,train
-MABrNcrZAlU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\MABrNcrZAlU.mp4,Outdoor Recreation,train
-1QaBAD7T1_4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1QaBAD7T1_4.mp4,Outdoor Recreation,train
-hKQJlcd81wk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hKQJlcd81wk.mp4,Outdoor Recreation,train
-gaIdkmE2cf8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gaIdkmE2cf8.mp4,Outdoor Recreation,train
-IieGS7Nk66k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\IieGS7Nk66k.mp4,Outdoor Recreation,train
-8x0D2jIXLNA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\8x0D2jIXLNA.mp4,Outdoor Recreation,test
-Ri-61_KTioQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Ri-61_KTioQ.mp4,Outdoor Recreation,test
-CXjP4bX7XPw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\CXjP4bX7XPw.mp4,Individual Sports,train
-ejGwXQrdBB0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ejGwXQrdBB0.mp4,Individual Sports,train
-6eLP2lwz2LI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6eLP2lwz2LI.mp4,Individual Sports,validation
-wsrOEiVr0N0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wsrOEiVr0N0.mp4,Individual Sports,validation
-txxR4R6g5Uc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\txxR4R6g5Uc.mp4,Individual Sports,train
-QZ9tNOp09OE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\QZ9tNOp09OE.mp4,Individual Sports,train
-5Ve3qu4wuPE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\5Ve3qu4wuPE.mp4,Individual Sports,train
-p0wxjZazRJs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\p0wxjZazRJs.mp4,Individual Sports,validation
-UmteRWUihXw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\UmteRWUihXw.mp4,Individual Sports,train
-J03d7JLtyIk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\J03d7JLtyIk.mp4,Individual Sports,train
-58AkY7LSPTg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\58AkY7LSPTg.mp4,Individual Sports,test
-ys6KVWA4okw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ys6KVWA4okw.mp4,Individual Sports,train
-gLeKEbhARLI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gLeKEbhARLI.mp4,Individual Sports,train
-KT8gsIqgwz4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KT8gsIqgwz4.mp4,Individual Sports,train
-LiJUia6Tk34,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LiJUia6Tk34.mp4,Individual Sports,test
-ZF8RF-eD9-k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZF8RF-eD9-k.mp4,Individual Sports,train
-7lwVuTiU1i4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\7lwVuTiU1i4.mp4,Individual Sports,train
-hKw_F1RN8xc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hKw_F1RN8xc.mp4,Individual Sports,train
-nolLDjyoFR4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nolLDjyoFR4.mp4,Individual Sports,validation
-kbgkeTTSau8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\kbgkeTTSau8.mp4,Individual Sports,train
-phaaWFbqvNA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\phaaWFbqvNA.mp4,Individual Sports,test
-KnI2q2KvD6g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KnI2q2KvD6g.mp4,Individual Sports,validation
-z2mEVHn2NeE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\z2mEVHn2NeE.mp4,Individual Sports,validation
-WKS9tfb3zkg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WKS9tfb3zkg.mp4,Individual Sports,test
-5wQp85KH-f0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\5wQp85KH-f0.mp4,Individual Sports,train
-kLYktkGioQc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\kLYktkGioQc.mp4,Individual Sports,train
-dSnGVWaYas8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dSnGVWaYas8.mp4,Individual Sports,train
-rbVPFVI9w4A,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\rbVPFVI9w4A.mp4,Individual Sports,train
-0YyzReL0uDA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0YyzReL0uDA.mp4,Individual Sports,test
-j1iboEkQspk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\j1iboEkQspk.mp4,Individual Sports,train
-JaO6krntJew,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JaO6krntJew.mp4,Individual Sports,validation
-UrEjt3z16c8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\UrEjt3z16c8.mp4,Individual Sports,train
-kPGEn0LQBSs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\kPGEn0LQBSs.mp4,Individual Sports,test
-wSf2mvd8ywc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wSf2mvd8ywc.mp4,Individual Sports,train
-hmAqWfQsgxI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hmAqWfQsgxI.mp4,Individual Sports,train
-O1kqiC0hzVc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\O1kqiC0hzVc.mp4,Individual Sports,test
-W7SAmqun7fA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\W7SAmqun7fA.mp4,Individual Sports,validation
-kwMBoM79pYs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\kwMBoM79pYs.mp4,Individual Sports,train
-mlBr3Qd_kJg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mlBr3Qd_kJg.mp4,Individual Sports,test
-W5u24y7coPE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\W5u24y7coPE.mp4,Individual Sports,train
-RNIRPqs2Mww,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RNIRPqs2Mww.mp4,Team Sports,test
-WBqF0ScwuKU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WBqF0ScwuKU.mp4,Team Sports,train
-gwmvw40DWFo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gwmvw40DWFo.mp4,Team Sports,validation
-l8gHa8Ncl5g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\l8gHa8Ncl5g.mp4,Team Sports,train
-fcnkJ0ZiA20,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fcnkJ0ZiA20.mp4,Team Sports,test
-Kg_v94RmMEU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Kg_v94RmMEU.mp4,Team Sports,train
-Duj54AHLDvY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Duj54AHLDvY.mp4,Team Sports,test
-COxw5L6aBYU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\COxw5L6aBYU.mp4,Team Sports,train
-_I6TUm62wvA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_I6TUm62wvA.mp4,Team Sports,test
-0JwBpx4LzmA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0JwBpx4LzmA.mp4,Team Sports,train
-eUHa9hnLvng,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eUHa9hnLvng.mp4,Team Sports,train
-EahzW2V-yPo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EahzW2V-yPo.mp4,Team Sports,train
-j9QXsddTFlE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\j9QXsddTFlE.mp4,Team Sports,train
-iA2HSUBHzeI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\iA2HSUBHzeI.mp4,Team Sports,test
-eukxICo4FkU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eukxICo4FkU.mp4,Team Sports,train
-GaAoZahCDwM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GaAoZahCDwM.mp4,Team Sports,train
-Hz9xdL-2f1Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Hz9xdL-2f1Q.mp4,Team Sports,train
-ntukbue8ZG0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ntukbue8ZG0.mp4,Team Sports,train
-fy8mKdOLiw8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fy8mKdOLiw8.mp4,Team Sports,train
-67wbR_eC4NE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\67wbR_eC4NE.mp4,Team Sports,train
-3g0AbnvePjc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3g0AbnvePjc.mp4,Team Sports,train
-PK_45PA9BGo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PK_45PA9BGo.mp4,Team Sports,test
-Gbdu1VhdtyY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Gbdu1VhdtyY.mp4,Team Sports,test
-KxslLWZrHt4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KxslLWZrHt4.mp4,Team Sports,validation
-ZCShNwTJL2Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZCShNwTJL2Q.mp4,Team Sports,train
-iakqfdyqM2Y,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\iakqfdyqM2Y.mp4,Team Sports,validation
-adY_0THVwwQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\adY_0THVwwQ.mp4,Team Sports,validation
-PjXcn-PBQ_I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PjXcn-PBQ_I.mp4,Team Sports,train
-qQprHwkIKPo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\qQprHwkIKPo.mp4,Team Sports,train
-r1M4mTYjOHI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\r1M4mTYjOHI.mp4,Team Sports,train
-6_axU7AJJnA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6_axU7AJJnA.mp4,Team Sports,train
-2YIqSIDmFTA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2YIqSIDmFTA.mp4,Team Sports,train
-s8HKo3oI6SI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\s8HKo3oI6SI.mp4,Team Sports,validation
-xkn7C387FdE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xkn7C387FdE.mp4,Team Sports,validation
-yAXlui6W0dQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\yAXlui6W0dQ.mp4,Team Sports,test
-hgM8ouMuiJQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hgM8ouMuiJQ.mp4,Team Sports,train
-RemOy-DONvY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RemOy-DONvY.mp4,Team Sports,validation
-6msNOk8uhaI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6msNOk8uhaI.mp4,Team Sports,train
-PIFX78eeTUU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PIFX78eeTUU.mp4,Team Sports,train
-GQEY2hR6MmQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GQEY2hR6MmQ.mp4,Team Sports,validation
-JJSqnC5QRPY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JJSqnC5QRPY.mp4,Personal Fitness,train
-mdV8Ajwbe5Y,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mdV8Ajwbe5Y.mp4,Personal Fitness,train
-EOJ56FEp02k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EOJ56FEp02k.mp4,Personal Fitness,train
-WRKhlLOjTMg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WRKhlLOjTMg.mp4,Personal Fitness,train
-iet0IEFOb_I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\iet0IEFOb_I.mp4,Personal Fitness,train
-NkXDy8K-1jY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NkXDy8K-1jY.mp4,Personal Fitness,train
-cfRwUr5V3oU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cfRwUr5V3oU.mp4,Personal Fitness,train
-fntGGxIqk2o,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fntGGxIqk2o.mp4,Personal Fitness,validation
-37afp6dJ40g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\37afp6dJ40g.mp4,Personal Fitness,validation
-AYwM-OdOXrw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AYwM-OdOXrw.mp4,Personal Fitness,train
-Ft_sWGJclTk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Ft_sWGJclTk.mp4,Personal Fitness,train
-gUvFEVbPJbU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gUvFEVbPJbU.mp4,Personal Fitness,train
-aIrESWon4gg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aIrESWon4gg.mp4,Personal Fitness,test
-ipz6ubzBogM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ipz6ubzBogM.mp4,Personal Fitness,validation
-NlvoKLFrHps,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NlvoKLFrHps.mp4,Personal Fitness,test
-OykhiwyPyy8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\OykhiwyPyy8.mp4,Personal Fitness,validation
-P4xXbPhzUrQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\P4xXbPhzUrQ.mp4,Personal Fitness,train
-igkEetgrojM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\igkEetgrojM.mp4,Personal Fitness,test
-LsWui2L_r2c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LsWui2L_r2c.mp4,Personal Fitness,train
-vdQBHCBQBNo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\vdQBHCBQBNo.mp4,Personal Fitness,train
-NsmUfqii1Jw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NsmUfqii1Jw.mp4,Personal Fitness,test
-p8Mr3jb1IJA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\p8Mr3jb1IJA.mp4,Personal Fitness,train
-pEj-4Lk4xxE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pEj-4Lk4xxE.mp4,Personal Fitness,validation
-aY8Q5nxiOKk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aY8Q5nxiOKk.mp4,Personal Fitness,validation
-RbNfPWP0A_g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RbNfPWP0A_g.mp4,Personal Fitness,test
-0K4PeS4I3Vo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0K4PeS4I3Vo.mp4,Personal Fitness,test
-Q-Qrizh-Cxk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Q-Qrizh-Cxk.mp4,Personal Fitness,train
-DG0iFT5j6qk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\DG0iFT5j6qk.mp4,Personal Fitness,validation
-0Gu3WrJopB4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0Gu3WrJopB4.mp4,Personal Fitness,test
-IuGmZL9tUq0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\IuGmZL9tUq0.mp4,Personal Fitness,validation
-RTeop4xVDlE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RTeop4xVDlE.mp4,Personal Fitness,train
-FxCR4_M40yo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FxCR4_M40yo.mp4,Personal Fitness,train
-iwZHkbWTQkw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\iwZHkbWTQkw.mp4,Personal Fitness,train
-KhukE0wAmXE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KhukE0wAmXE.mp4,Personal Fitness,train
-KzB0P05-Sms,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KzB0P05-Sms.mp4,Personal Fitness,train
-V3gHK-tq2tY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\V3gHK-tq2tY.mp4,Personal Fitness,train
-mFJpreQbN3c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mFJpreQbN3c.mp4,Personal Fitness,train
-RODB_-UT0mo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RODB_-UT0mo.mp4,Personal Fitness,train
-IjuUDuyTUH4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\IjuUDuyTUH4.mp4,Personal Fitness,train
-krv3cFJ-8LM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\krv3cFJ-8LM.mp4,Personal Fitness,test
+uWs09A0UrZM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\uWs09A0UrZM.mp4,Crafts,train
+scGu-Re64M8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\scGu-Re64M8.mp4,Crafts,test
+Yx3k9b4lVvE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Yx3k9b4lVvE.mp4,Crafts,validation
+aiQDNFwFs38,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aiQDNFwFs38.mp4,Crafts,train
+2jFb5A-eThY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2jFb5A-eThY.mp4,Crafts,train
+GteUPGLde5w,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GteUPGLde5w.mp4,Crafts,train
+isrf5DDmd9A,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\isrf5DDmd9A.mp4,Crafts,train
+ZoJpscqz1aw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZoJpscqz1aw.mp4,Crafts,test
+GXpEnMbyox4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GXpEnMbyox4.mp4,Crafts,train
+ahopurRH60U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ahopurRH60U.mp4,Crafts,train
+I9FWsTI3FbI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\I9FWsTI3FbI.mp4,Crafts,validation
+hNEUIC1o3B0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hNEUIC1o3B0.mp4,Crafts,train
+zz41bWdtjrI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\zz41bWdtjrI.mp4,Crafts,train
+sXRyq8f9z0o,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\sXRyq8f9z0o.mp4,Crafts,train
+-HPzDGPo-J8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-HPzDGPo-J8.mp4,Crafts,validation
+skzvxirerws,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\skzvxirerws.mp4,Crafts,train
+rsl6dF_xrhY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\rsl6dF_xrhY.mp4,Crafts,train
+N6GuaAuKfPM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\N6GuaAuKfPM.mp4,Crafts,train
+1LpjiaWHUcI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1LpjiaWHUcI.mp4,Crafts,test
+u99bDBYrNMg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\u99bDBYrNMg.mp4,Crafts,train
+L-qJkMYTm5I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\L-qJkMYTm5I.mp4,Crafts,test
+V-tCmU4LiaU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\V-tCmU4LiaU.mp4,Crafts,validation
+5I71er1vxZQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\5I71er1vxZQ.mp4,Crafts,test
+EZsP-RQiI6w,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EZsP-RQiI6w.mp4,Crafts,test
+i6HuzvQAFDI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i6HuzvQAFDI.mp4,Crafts,train
+LjufgOcZLZs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LjufgOcZLZs.mp4,Crafts,train
+GOEHcXHEyIo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GOEHcXHEyIo.mp4,Crafts,train
+SbnYrIknIuU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\SbnYrIknIuU.mp4,Crafts,train
+pD7Yo3RQL1Y,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pD7Yo3RQL1Y.mp4,Crafts,validation
+uBCKnQdlaQg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\uBCKnQdlaQg.mp4,Crafts,validation
+dxwHk0E-nIU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dxwHk0E-nIU.mp4,Crafts,train
+iPzV4a6w7U4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\iPzV4a6w7U4.mp4,Crafts,train
+Pm7CaqLl9eQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Pm7CaqLl9eQ.mp4,Crafts,train
+AUso2nQkwWQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AUso2nQkwWQ.mp4,Crafts,train
+L5YfxoZa9AY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\L5YfxoZa9AY.mp4,Crafts,train
+9FwBhxhuLTg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\9FwBhxhuLTg.mp4,Crafts,test
+AkhRNGP27dM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AkhRNGP27dM.mp4,Crafts,train
+JWC9V6UWVhc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JWC9V6UWVhc.mp4,Crafts,validation
+BLzcL9WhwZE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\BLzcL9WhwZE.mp4,Crafts,validation
+Hia_f3TrDLU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Hia_f3TrDLU.mp4,Crafts,test
+sdozWB4zsQI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\sdozWB4zsQI.mp4,Crafts,train
+TPSLZ530CpQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TPSLZ530CpQ.mp4,Crafts,validation
+mrpzko7S2rQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mrpzko7S2rQ.mp4,Crafts,validation
+CE1wQrWidds,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\CE1wQrWidds.mp4,Crafts,train
+C5hWaFQXH_o,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\C5hWaFQXH_o.mp4,Crafts,test
+9pDdFD0rkLY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\9pDdFD0rkLY.mp4,Crafts,train
+0aEM91FqtWk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0aEM91FqtWk.mp4,Crafts,train
+bFWoBGLqfic,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bFWoBGLqfic.mp4,Crafts,validation
+GPugMe4ePEw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GPugMe4ePEw.mp4,Crafts,train
+Xt5FKl3R10I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Xt5FKl3R10I.mp4,Crafts,test
+1tCf_nTZDRk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1tCf_nTZDRk.mp4,Crafts,train
+eWWw7tJl9ZM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eWWw7tJl9ZM.mp4,Crafts,validation
+TkWpLngCZcw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TkWpLngCZcw.mp4,Crafts,train
+-Z_Ul4A9AEU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-Z_Ul4A9AEU.mp4,Crafts,test
+WeN1d0AJXOM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WeN1d0AJXOM.mp4,Crafts,train
+-ckb8Dr0if8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-ckb8Dr0if8.mp4,Crafts,train
+Y4gvzukYuys,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Y4gvzukYuys.mp4,Crafts,train
+wInjB-nIGhM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wInjB-nIGhM.mp4,Crafts,train
+q4gJSR4RtDw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\q4gJSR4RtDw.mp4,Crafts,train
+27jeoRtIJVE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\27jeoRtIJVE.mp4,Crafts,test
+9t-BjJcqRO0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\9t-BjJcqRO0.mp4,Games,train
+WKGnMlPENHI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WKGnMlPENHI.mp4,Games,test
+2aQr2knglAc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2aQr2knglAc.mp4,Games,train
+60JLIiXmXTQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\60JLIiXmXTQ.mp4,Games,validation
+d_ZW8Jq9FYA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\d_ZW8Jq9FYA.mp4,Games,train
+srJW43aIsHk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\srJW43aIsHk.mp4,Games,validation
+IIGx2E0-cN0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\IIGx2E0-cN0.mp4,Games,validation
+JSWX4BIUCLE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JSWX4BIUCLE.mp4,Games,test
+nRq0DrGYZEs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nRq0DrGYZEs.mp4,Games,train
+-fOA51W-TVo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-fOA51W-TVo.mp4,Games,test
+l0NKq3eQM4Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\l0NKq3eQM4Q.mp4,Games,train
+EIKt_T2RrUw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EIKt_T2RrUw.mp4,Games,train
+AJ-pl-4r9n8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AJ-pl-4r9n8.mp4,Games,train
+LPHasL_BNgo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LPHasL_BNgo.mp4,Games,test
+xhu_eI4nWIc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xhu_eI4nWIc.mp4,Games,validation
+S1AbtTdAgtM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\S1AbtTdAgtM.mp4,Games,train
+xFs8NsmOs64,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xFs8NsmOs64.mp4,Games,validation
+rILhBabHYH0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\rILhBabHYH0.mp4,Games,validation
+ZomKQ0JY2kE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZomKQ0JY2kE.mp4,Games,train
+F2mmfFsp800,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\F2mmfFsp800.mp4,Games,train
+E0zqIiKgZNo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\E0zqIiKgZNo.mp4,Games,train
+M02ek2mkB6E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\M02ek2mkB6E.mp4,Games,train
+cKmbjF-sL3Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cKmbjF-sL3Q.mp4,Games,train
+4UrgDvaSkiM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4UrgDvaSkiM.mp4,Games,train
+Masx39cP0Ok,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Masx39cP0Ok.mp4,Games,train
+4w9ETBwQeI0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4w9ETBwQeI0.mp4,Games,test
+GQqwvpVdKaw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GQqwvpVdKaw.mp4,Games,train
+bPwIcGjYkkE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bPwIcGjYkkE.mp4,Games,train
+pbE6SRQ7PoA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pbE6SRQ7PoA.mp4,Games,validation
+dWttEUMFXH4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dWttEUMFXH4.mp4,Games,train
+xCrB3VsNfkE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xCrB3VsNfkE.mp4,Games,validation
+ZfRoAcb1xi0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZfRoAcb1xi0.mp4,Games,train
+_vLrTtZUe18,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_vLrTtZUe18.mp4,Games,train
+DRkaTFdx-po,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\DRkaTFdx-po.mp4,Games,test
+FD5CM5_6rFA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FD5CM5_6rFA.mp4,Games,validation
+zde7dY3kGgo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\zde7dY3kGgo.mp4,Games,test
+Yhh-mttf10E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Yhh-mttf10E.mp4,Games,train
+Bi5Zj6mD1-M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Bi5Zj6mD1-M.mp4,Games,train
+xsXiEYVXRhQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xsXiEYVXRhQ.mp4,Games,train
+HTW9hK0RasU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\HTW9hK0RasU.mp4,Games,validation
+vkq3n0MUAQk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\vkq3n0MUAQk.mp4,Games,train
+FOWCH4kZ_vs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FOWCH4kZ_vs.mp4,Games,test
+gv7gaFi12NM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gv7gaFi12NM.mp4,Games,train
+BxRrZDvCOzE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\BxRrZDvCOzE.mp4,Games,validation
+_DlCxC0zBws,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_DlCxC0zBws.mp4,Games,train
+AlPLjXULRow,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AlPLjXULRow.mp4,Games,train
+WoZErM5K7nk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WoZErM5K7nk.mp4,Games,test
+e5dlxvjOsv4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\e5dlxvjOsv4.mp4,Games,train
+pGP72gUfYpw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pGP72gUfYpw.mp4,Games,train
+db7xoncD4l4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\db7xoncD4l4.mp4,Games,test
+wK1yTuHlJLQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wK1yTuHlJLQ.mp4,Games,train
+4wzBzXlVZvQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4wzBzXlVZvQ.mp4,Games,validation
+OZ4kzXmREpk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\OZ4kzXmREpk.mp4,Games,test
+VNCr1wyfcF8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\VNCr1wyfcF8.mp4,Games,train
+FQBUInH4h1I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FQBUInH4h1I.mp4,Games,test
+jF9IAO0LEVQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\jF9IAO0LEVQ.mp4,Games,train
+ReBjBLMN4nk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ReBjBLMN4nk.mp4,Games,train
+Wn54lwBsNKM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Wn54lwBsNKM.mp4,Games,train
+fronKSlesLY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fronKSlesLY.mp4,Games,train
+P9dYlui5orE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\P9dYlui5orE.mp4,Games,train
+BCABI3GOxBM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\BCABI3GOxBM.mp4,Woodworking,train
+Tx_No7Qe7Gc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Tx_No7Qe7Gc.mp4,Woodworking,test
+_Yy0meJGPQU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_Yy0meJGPQU.mp4,Woodworking,train
+3dXDfvU65YI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3dXDfvU65YI.mp4,Woodworking,test
+WRtIYZCGIT4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WRtIYZCGIT4.mp4,Woodworking,train
+qveVV7xPOhE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\qveVV7xPOhE.mp4,Woodworking,train
+-4ysXGz3rtA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-4ysXGz3rtA.mp4,Woodworking,train
+xjdO3KkOg4A,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xjdO3KkOg4A.mp4,Woodworking,train
+bHs5KC0SafU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bHs5KC0SafU.mp4,Woodworking,train
+GW_fdXHOWp4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\GW_fdXHOWp4.mp4,Woodworking,train
+sjyEkLwHtTc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\sjyEkLwHtTc.mp4,Woodworking,train
+yfLaILX7xsI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\yfLaILX7xsI.mp4,Woodworking,train
+5No_e4xSm6Y,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\5No_e4xSm6Y.mp4,Woodworking,train
+j3oAast6urk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\j3oAast6urk.mp4,Woodworking,test
+_7uSfjEPm5o,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_7uSfjEPm5o.mp4,Woodworking,train
+29ESce1kqRc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\29ESce1kqRc.mp4,Woodworking,test
+paK3yy4R0z4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\paK3yy4R0z4.mp4,Woodworking,train
+dTfT8ya4FAU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dTfT8ya4FAU.mp4,Woodworking,test
+Eynz6Hmh-h0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Eynz6Hmh-h0.mp4,Woodworking,train
+hNJZ6A5hIK8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hNJZ6A5hIK8.mp4,Woodworking,validation
+XH9TvVcvIR8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\XH9TvVcvIR8.mp4,Woodworking,validation
+LYQ9zN7-45k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LYQ9zN7-45k.mp4,Woodworking,train
+OM34gCD7W4U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\OM34gCD7W4U.mp4,Woodworking,train
+x0dol2B45nU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\x0dol2B45nU.mp4,Woodworking,train
+2IlZpNWhxRQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2IlZpNWhxRQ.mp4,Woodworking,validation
+I2rDgvopn_M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\I2rDgvopn_M.mp4,Woodworking,train
+cGjrtNNzY9E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cGjrtNNzY9E.mp4,Woodworking,train
+cZnKxX34AgQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\cZnKxX34AgQ.mp4,Woodworking,train
+94BmlYlm6XE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\94BmlYlm6XE.mp4,Woodworking,test
+mCmcvpeQhB0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mCmcvpeQhB0.mp4,Woodworking,train
+EonuRSEd2O8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EonuRSEd2O8.mp4,Woodworking,train
+s02UNrZ1Z40,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\s02UNrZ1Z40.mp4,Woodworking,train
+yty1b7cPnlE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\yty1b7cPnlE.mp4,Woodworking,validation
+WDEyGgx0ddU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WDEyGgx0ddU.mp4,Woodworking,train
+5f3CogibSbU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\5f3CogibSbU.mp4,Woodworking,validation
+mmxwLOAfrJA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\mmxwLOAfrJA.mp4,Woodworking,test
+G21BHZmzIm0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\G21BHZmzIm0.mp4,Woodworking,train
+_oOGkGZpL0Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_oOGkGZpL0Q.mp4,Woodworking,validation
+OyVtLznLzfk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\OyVtLznLzfk.mp4,Woodworking,train
+a3cS56LKXOs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\a3cS56LKXOs.mp4,Woodworking,validation
+3emuv3jXNI0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3emuv3jXNI0.mp4,Woodworking,test
+9nqKwDSfoJI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\9nqKwDSfoJI.mp4,Woodworking,validation
+2D5GClkYV10,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2D5GClkYV10.mp4,Woodworking,train
+LdyJgNSoDQs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LdyJgNSoDQs.mp4,Woodworking,train
+NtHurRU_3-E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NtHurRU_3-E.mp4,Woodworking,train
+i0UootcFSWw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i0UootcFSWw.mp4,Woodworking,validation
+W9ErGC87auI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\W9ErGC87auI.mp4,Woodworking,train
+6UZ2WtXlVoc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6UZ2WtXlVoc.mp4,Woodworking,validation
+Wgyx8mG17f8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Wgyx8mG17f8.mp4,Woodworking,train
+NW0kNJaiMHA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NW0kNJaiMHA.mp4,Woodworking,test
+yFA2mrEjuqo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\yFA2mrEjuqo.mp4,Woodworking,train
+6HQx099NwLY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6HQx099NwLY.mp4,Woodworking,train
+PKek5udKTxQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PKek5udKTxQ.mp4,Woodworking,test
+uisyYHgcUgc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\uisyYHgcUgc.mp4,Woodworking,test
+o0UKFi7IZDI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\o0UKFi7IZDI.mp4,Woodworking,train
+XgWChxzW6Zg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\XgWChxzW6Zg.mp4,Woodworking,test
+8bzm6S9I7GY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\8bzm6S9I7GY.mp4,Woodworking,validation
+n7CiwlDwx4M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\n7CiwlDwx4M.mp4,Woodworking,train
+evUB_xdcvhw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\evUB_xdcvhw.mp4,Woodworking,train
+1z_d3r46s8g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1z_d3r46s8g.mp4,Woodworking,validation
+ZHqcU-9IgWk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZHqcU-9IgWk.mp4,Toys,validation
+QV1UJ1q5_lc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\QV1UJ1q5_lc.mp4,Toys,train
+XVbqyxG72ao,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\XVbqyxG72ao.mp4,Toys,test
+R9fGA6tb5Jk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\R9fGA6tb5Jk.mp4,Toys,train
+Lwj3ml90xGc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Lwj3ml90xGc.mp4,Toys,train
+m1xRPFrs6f8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\m1xRPFrs6f8.mp4,Toys,validation
+Dws0wwrLz7o,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Dws0wwrLz7o.mp4,Toys,train
+gDMqC3coBnc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gDMqC3coBnc.mp4,Toys,validation
+tSCgWRsPoho,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\tSCgWRsPoho.mp4,Toys,validation
+z42QOvQZ4Qw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\z42QOvQZ4Qw.mp4,Toys,train
+95PJOWphlqo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\95PJOWphlqo.mp4,Toys,test
+RjZ4t8DfEBQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RjZ4t8DfEBQ.mp4,Toys,train
+h_icMyni9G4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\h_icMyni9G4.mp4,Toys,test
+KEEn2640cac,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KEEn2640cac.mp4,Toys,train
+II_a00pSCdk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\II_a00pSCdk.mp4,Toys,validation
+6AaRQrwNtjQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6AaRQrwNtjQ.mp4,Toys,train
+RhTGL4iArR0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RhTGL4iArR0.mp4,Toys,train
+0RIs0aHvsUM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0RIs0aHvsUM.mp4,Toys,train
+EZdsSK2ely4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EZdsSK2ely4.mp4,Toys,train
+TVlwpPBYFEQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TVlwpPBYFEQ.mp4,Toys,validation
+B8HlKsfu8xI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\B8HlKsfu8xI.mp4,Toys,train
+Vcmfkn8xjIA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Vcmfkn8xjIA.mp4,Toys,train
+EOXexxAkp5w,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\EOXexxAkp5w.mp4,Toys,train
+i1Z1WNIfJgw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i1Z1WNIfJgw.mp4,Toys,test
+6I7iQIJCwXU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6I7iQIJCwXU.mp4,Toys,test
+2Xe77t1nmTs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2Xe77t1nmTs.mp4,Toys,train
+wiPD9X43knU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wiPD9X43knU.mp4,Toys,validation
+fVRTQSVghEE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fVRTQSVghEE.mp4,Toys,validation
+KndSVsY5HWM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KndSVsY5HWM.mp4,Toys,train
+i2bJRsuqtuI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i2bJRsuqtuI.mp4,Toys,test
+6-KYtgkEu_4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6-KYtgkEu_4.mp4,Toys,train
+HJE-e40BFcI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\HJE-e40BFcI.mp4,Toys,train
+52L2hCLpdlk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\52L2hCLpdlk.mp4,Toys,test
+so2GFhHR7qc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\so2GFhHR7qc.mp4,Toys,train
+anR_5PzBALI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\anR_5PzBALI.mp4,Toys,train
+WE3LTQaWaeQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WE3LTQaWaeQ.mp4,Toys,train
+fc71bt8CPYw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fc71bt8CPYw.mp4,Toys,validation
+w4J06BD1R8w,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\w4J06BD1R8w.mp4,Toys,train
+an90quMqV7c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\an90quMqV7c.mp4,Toys,validation
+Ip4uktgjhek,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Ip4uktgjhek.mp4,Toys,train
+tZyagqOYiBE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\tZyagqOYiBE.mp4,Toys,test
+eCZ09EKFdSA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eCZ09EKFdSA.mp4,Toys,train
+I_oNxAWtowY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\I_oNxAWtowY.mp4,Toys,train
+4YdGdIWklgw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4YdGdIWklgw.mp4,Toys,test
+xvUb0K8N3zo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xvUb0K8N3zo.mp4,Toys,train
+Ljo-rh9erlA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Ljo-rh9erlA.mp4,Toys,train
+bx7G75te-pw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bx7G75te-pw.mp4,Toys,train
+ZiBp390dqeE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ZiBp390dqeE.mp4,Toys,train
+-JNVRNDfP58,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-JNVRNDfP58.mp4,Toys,validation
+73cIybNC-1s,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\73cIybNC-1s.mp4,Toys,train
+i4k00JeSxY8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\i4k00JeSxY8.mp4,Toys,test
+3ISkN5AbRBk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3ISkN5AbRBk.mp4,Toys,test
+_ayT0EZwbks,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_ayT0EZwbks.mp4,Toys,train
+0HpfXJSCr-s,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0HpfXJSCr-s.mp4,Toys,train
+naznlTaV2_U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\naznlTaV2_U.mp4,Toys,train
+r_69MJ9bzcY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\r_69MJ9bzcY.mp4,Toys,train
+H2IIjhHeB0M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\H2IIjhHeB0M.mp4,Toys,train
+4U6vGYwUQ8M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4U6vGYwUQ8M.mp4,Toys,train
+ivXfqZpBTGI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ivXfqZpBTGI.mp4,Toys,test
+qHQOKpHJcZE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\qHQOKpHJcZE.mp4,Toys,validation
+aPNTutAtbSU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aPNTutAtbSU.mp4,Tricks and Pranks,test
+-zO5N7mpxDk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-zO5N7mpxDk.mp4,Tricks and Pranks,train
+Ei2CtpX4gJk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Ei2CtpX4gJk.mp4,Tricks and Pranks,validation
+6tVsAmIpNLE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6tVsAmIpNLE.mp4,Tricks and Pranks,train
+ldtMV5ZKru0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ldtMV5ZKru0.mp4,Tricks and Pranks,train
+wV1r8GTFaDc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\wV1r8GTFaDc.mp4,Tricks and Pranks,validation
+0G9MBVgc84c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0G9MBVgc84c.mp4,Tricks and Pranks,validation
+xv1B8s9XzAo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xv1B8s9XzAo.mp4,Tricks and Pranks,train
+nC1SgnzVRdg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nC1SgnzVRdg.mp4,Tricks and Pranks,validation
+TzWsIyQQ4pQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TzWsIyQQ4pQ.mp4,Tricks and Pranks,train
+MfTmlOZbXgs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\MfTmlOZbXgs.mp4,Tricks and Pranks,validation
+JJUI4h5Cd9I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JJUI4h5Cd9I.mp4,Tricks and Pranks,train
+qmgua1IX-Jo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\qmgua1IX-Jo.mp4,Tricks and Pranks,train
+E5nhruR3oxg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\E5nhruR3oxg.mp4,Tricks and Pranks,train
+-I4gg5bqNu0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\-I4gg5bqNu0.mp4,Tricks and Pranks,train
+gtWWoHE9Iws,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gtWWoHE9Iws.mp4,Tricks and Pranks,validation
+gLYXXGSJv0M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gLYXXGSJv0M.mp4,Tricks and Pranks,train
+nBejPEs73Rc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nBejPEs73Rc.mp4,Tricks and Pranks,test
+MF_-7gn_lLE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\MF_-7gn_lLE.mp4,Tricks and Pranks,test
+FXl0PZ36HS8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\FXl0PZ36HS8.mp4,Tricks and Pranks,test
+PJnHLhuBh6Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PJnHLhuBh6Q.mp4,Tricks and Pranks,train
+nQkY-1gB8s4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nQkY-1gB8s4.mp4,Tricks and Pranks,test
+TjZ1c9HuNRA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\TjZ1c9HuNRA.mp4,Tricks and Pranks,train
+OIQ7mGbHpE4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\OIQ7mGbHpE4.mp4,Tricks and Pranks,train
+8iTrYoLaA2U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\8iTrYoLaA2U.mp4,Tricks and Pranks,train
+M9H_WjPGADw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\M9H_WjPGADw.mp4,Tricks and Pranks,test
+quTt-k8rrRk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\quTt-k8rrRk.mp4,Tricks and Pranks,train
+XcQ-beQc7ko,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\XcQ-beQc7ko.mp4,Tricks and Pranks,train
+9ByoGAcKXqo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\9ByoGAcKXqo.mp4,Tricks and Pranks,validation
+nDelxxf8mFM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nDelxxf8mFM.mp4,Tricks and Pranks,train
+XYfc8VD3J5c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\XYfc8VD3J5c.mp4,Tricks and Pranks,train
+0vhfSPFgTMc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0vhfSPFgTMc.mp4,Tricks and Pranks,validation
+d5DgH5p4-IQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\d5DgH5p4-IQ.mp4,Tricks and Pranks,validation
+aqjYcRspdjw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aqjYcRspdjw.mp4,Tricks and Pranks,train
+W1et1WA1xp4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\W1et1WA1xp4.mp4,Tricks and Pranks,train
+4mzl4GaLVP8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4mzl4GaLVP8.mp4,Tricks and Pranks,test
+G6g4h-kxrH0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\G6g4h-kxrH0.mp4,Tricks and Pranks,train
+AtH8poVP7wg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AtH8poVP7wg.mp4,Tricks and Pranks,train
+eUep0DBPqe4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\eUep0DBPqe4.mp4,Tricks and Pranks,validation
+aXVdP-iuRzU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aXVdP-iuRzU.mp4,Tricks and Pranks,train
+nmNkeD8F19I,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\nmNkeD8F19I.mp4,Tricks and Pranks,test
+pz9b7aLg5Vc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pz9b7aLg5Vc.mp4,Tricks and Pranks,train
+JpLXxD6U1II,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JpLXxD6U1II.mp4,Tricks and Pranks,train
+AgjUqAab9SI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\AgjUqAab9SI.mp4,Tricks and Pranks,train
+DOFX41oQ0iA,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\DOFX41oQ0iA.mp4,Tricks and Pranks,train
+sJ5cD9xvqew,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\sJ5cD9xvqew.mp4,Tricks and Pranks,train
+KvCxDEjg2Ac,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KvCxDEjg2Ac.mp4,Tricks and Pranks,train
+R41cExMQqSE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\R41cExMQqSE.mp4,Tricks and Pranks,test
+oBqTDGQ_szw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\oBqTDGQ_szw.mp4,Tricks and Pranks,train
+0qsgukrxbvQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0qsgukrxbvQ.mp4,Tricks and Pranks,validation
+98zmTtm6EVU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\98zmTtm6EVU.mp4,Tricks and Pranks,test
+7YQIJpoVhI0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\7YQIJpoVhI0.mp4,Tricks and Pranks,train
+aQgze56g9oo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\aQgze56g9oo.mp4,Tricks and Pranks,train
+ie1Qnn9wiJQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ie1Qnn9wiJQ.mp4,Tricks and Pranks,train
+s1opSKwApLU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\s1opSKwApLU.mp4,Tricks and Pranks,train
+gZLIwm7xdOQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gZLIwm7xdOQ.mp4,Tricks and Pranks,validation
+RQxfatg4dBU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RQxfatg4dBU.mp4,Tricks and Pranks,test
+A8tSSqcrMlQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\A8tSSqcrMlQ.mp4,Tricks and Pranks,test
+_NPPyo2IlyM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_NPPyo2IlyM.mp4,Tricks and Pranks,train
+jb1j-JVpNVk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\jb1j-JVpNVk.mp4,Tricks and Pranks,train
+dLtd34PN3Co,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dLtd34PN3Co.mp4,Photography,test
+a6a1vVVJHtk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\a6a1vVVJHtk.mp4,Photography,train
+WkTp3CohP_E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\WkTp3CohP_E.mp4,Photography,test
+xHdwwClEPpc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xHdwwClEPpc.mp4,Photography,train
+njBRo-zIxLE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\njBRo-zIxLE.mp4,Photography,train
+PM19W5m5dQg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PM19W5m5dQg.mp4,Photography,train
+3bnG_SdwmOw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3bnG_SdwmOw.mp4,Photography,test
+NXnBCkF9jUQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\NXnBCkF9jUQ.mp4,Photography,test
+Urw-gEL772E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Urw-gEL772E.mp4,Photography,validation
+_GDG2Y5k82U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\_GDG2Y5k82U.mp4,Photography,train
+BJv5kdgFJ_U,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\BJv5kdgFJ_U.mp4,Photography,train
+tHtPFUkHGSU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\tHtPFUkHGSU.mp4,Photography,validation
+F6g2zxc97Cs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\F6g2zxc97Cs.mp4,Photography,train
+Chydzbvq6q4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Chydzbvq6q4.mp4,Photography,test
+4rBWzu7bL7E,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\4rBWzu7bL7E.mp4,Photography,train
+hnZfnoVFpK8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\hnZfnoVFpK8.mp4,Photography,train
+0EFOqkPqx88,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0EFOqkPqx88.mp4,Photography,train
+0y9DGLx3eqo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\0y9DGLx3eqo.mp4,Photography,train
+VYSdrL4RtbE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\VYSdrL4RtbE.mp4,Photography,train
+dsNEslrq89Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dsNEslrq89Q.mp4,Photography,train
+fhThakIYfR0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\fhThakIYfR0.mp4,Photography,train
+caB6X_cWQ2k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\caB6X_cWQ2k.mp4,Photography,validation
+zfskvjrpaqs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\zfskvjrpaqs.mp4,Photography,validation
+1XMg6NfTq8c,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\1XMg6NfTq8c.mp4,Photography,validation
+gP4be8eFCug,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\gP4be8eFCug.mp4,Photography,train
+lbzKXNq0bsM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\lbzKXNq0bsM.mp4,Photography,train
+vBW1UovTWv4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\vBW1UovTWv4.mp4,Photography,test
+KqMBJ5gVQp0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\KqMBJ5gVQp0.mp4,Photography,test
+U_uaa-Y0CvQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\U_uaa-Y0CvQ.mp4,Photography,train
+uDcepzxGb98,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\uDcepzxGb98.mp4,Photography,train
+bC3mnfSWzws,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bC3mnfSWzws.mp4,Photography,train
+t-XSi7YhMEk,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\t-XSi7YhMEk.mp4,Photography,train
+V5zs-PAHIqo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\V5zs-PAHIqo.mp4,Photography,test
+F13B-k3ZsJs,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\F13B-k3ZsJs.mp4,Photography,test
+6YKhxRYkwfo,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\6YKhxRYkwfo.mp4,Photography,validation
+Db54yKnD_7M,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Db54yKnD_7M.mp4,Photography,train
+pgFAk8vA3_k,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\pgFAk8vA3_k.mp4,Photography,validation
+ymrTyEk7UiU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ymrTyEk7UiU.mp4,Photography,train
+PdAwgbsUS5g,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\PdAwgbsUS5g.mp4,Photography,train
+LiDCkRSO_eE,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\LiDCkRSO_eE.mp4,Photography,validation
+lj3LalbkYMQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\lj3LalbkYMQ.mp4,Photography,validation
+JZWefk0zPDc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\JZWefk0zPDc.mp4,Photography,validation
+Wgfa1614vQI,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\Wgfa1614vQI.mp4,Photography,test
+HAsnzO9lywg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\HAsnzO9lywg.mp4,Photography,test
+yWv_AxBH3qw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\yWv_AxBH3qw.mp4,Photography,train
+3ZcdnQgs-kU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\3ZcdnQgs-kU.mp4,Photography,train
+zKvyTZBcxN0,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\zKvyTZBcxN0.mp4,Photography,train
+uFnuGIvk5N4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\uFnuGIvk5N4.mp4,Photography,validation
+bAi6KuY8qQc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bAi6KuY8qQc.mp4,Photography,validation
+xsoMYGOrReQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\xsoMYGOrReQ.mp4,Photography,train
+UIJScpkRSC4,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\UIJScpkRSC4.mp4,Photography,train
+bg2U2vxBir8,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\bg2U2vxBir8.mp4,Photography,test
+ezrLW6rgJNg,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\ezrLW6rgJNg.mp4,Photography,train
+sKEpeoiUMSM,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\sKEpeoiUMSM.mp4,Photography,train
+2QxSmYZ6G7Q,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\2QxSmYZ6G7Q.mp4,Photography,train
+jkOFpamIcrY,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\jkOFpamIcrY.mp4,Photography,train
+RU_dgNK0cuw,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\RU_dgNK0cuw.mp4,Photography,train
+UOf59n0tXEQ,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\UOf59n0tXEQ.mp4,Photography,train
+dHSQAEam2yc,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\dHSQAEam2yc.mp4,Photography,train
+8YJlZ0V3mIU,C:\Users\ilia\Desktop\Adaptive_Frame_Sampling\Adaptive_Frame_Sampling\dataset\videos\8YJlZ0V3mIU.mp4,Photography,train

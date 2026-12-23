@@ -90,13 +90,16 @@ def encode(encoder, frames, batch=16):
     return np.concatenate([encoder(frames[i:i+batch]).cpu().numpy() for i in range(0,len(frames),batch)])
 
 
-def pool(f):
-    # Mean visual content and mean temporal change (chronological order).
-    return np.r_[f.mean(axis=0), np.abs(np.diff(f,axis=0)).mean(axis=0) if len(f)>1 else np.zeros(f.shape[1])].astype(np.float32)
+class FrameClassifier(nn.Module):
+    """Process [batch, frames, 576] in both temporal directions."""
+    def __init__(self, num_classes):
+        super().__init__()
+        self.temporal = nn.GRU(576, 64, batch_first=True, bidirectional=True)
+        self.output = nn.Sequential(nn.Dropout(.2), nn.Linear(128, num_classes))
 
-
-def head(num_classes):
-    return nn.Sequential(nn.Linear(1152,128),nn.ReLU(),nn.Dropout(.2),nn.Linear(128,num_classes))
+    def forward(self, features):
+        _, hidden = self.temporal(features)
+        return self.output(torch.cat((hidden[0], hidden[1]), dim=1))
 
 
 def sync(device):
@@ -116,7 +119,7 @@ def infer(path, method, k, encoder, classifier, device, seed):
         ids = select(method,k,len(frames),seed,motion_scores(frames) if method=='Motion' else None)
         f = encode(encoder,frames[ids]); cnn_count = len(ids)
     with torch.inference_mode():
-        probs = classifier(torch.from_numpy(pool(f))[None].to(device)).softmax(1).cpu().numpy()[0]
+        probs = classifier(torch.from_numpy(f)[None].to(device)).softmax(1).cpu().numpy()[0]
     sync(device)
     elapsed = (time.perf_counter()-t)*1000
     peak = torch.cuda.max_memory_allocated(device)/1024**2 if device.type=='cuda' else None
@@ -135,7 +138,7 @@ def read_manifest(path):
 
 def train_head(x,y,xv,yv,classes,epochs,device,log):
     seed_all()
-    model = head(classes).to(device)
+    model = FrameClassifier(classes).to(device)
     optimizer = torch.optim.AdamW(model.parameters(),lr=.001,weight_decay=.0001)
     loss_fn = nn.CrossEntropyLoss()
     dataset = torch.utils.data.TensorDataset(torch.from_numpy(x),torch.from_numpy(y))
@@ -187,14 +190,15 @@ def run(manifest, output, epochs=20, device_name='auto', pretrained=True, log=pr
             x=[]
             for i,(f,m,s) in enumerate(cache):
                 ids=select(method,k,len(f),zlib.crc32(valid[i]['video_id'].encode())+SEED,m if method=='Motion' else s if method=='Semantic' else None)
-                x.append(pool(f[ids]))
+                x.append(f[ids])
             x=np.stack(x)
             model,vf=train_head(x[train],y[train],x[val],y[val],len(classes),epochs,device,log)
-            torch.save({'head':model.state_dict(),'classes':classes,'method':method,'frames':k,'pretrained':pretrained},out/f'{method}_{k}.pt')
-            with torch.inference_mode(): model(torch.zeros((1,1152),device=device))
-            pred=[]; top=[]; timings=[]; peaks=[]; candidates=[]; cnn=[]
+            torch.save({'architecture':'bigru_v1','head':model.state_dict(),'classes':classes,'method':method,'frames':k,'pretrained':pretrained},out/f'{method}_{k}.pt')
+            with torch.inference_mode(): model(torch.zeros((1, *x.shape[1:]),device=device))
+            pred=[]; losses=[]; top=[]; timings=[]; peaks=[]; candidates=[]; cnn=[]
             for i in test:
                 r=valid[i]; p,ms,mb,n,processed,ts,selected= infer(r['path'],method,k,encoder,model,device,zlib.crc32(r['video_id'].encode())+SEED)
+                losses.append(-np.log(max(float(p[y[i]]), 1e-15)))
                 pred.append(int(p.argmax())); top.append(int(y[i] in np.argsort(p)[-min(3,len(classes)):])); timings.append(ms); candidates.append(n); cnn.append(processed)
                 if mb is not None: peaks.append(mb)
                 if i == test[0] and k == 8:
@@ -208,16 +212,16 @@ def run(manifest, output, epochs=20, device_name='auto', pretrained=True, log=pr
                     montage=np.vstack([np.hstack(tiles[:4]),np.hstack(tiles[4:])])
                     ok, data=cv2.imencode('.png',montage)
                     if ok: (out/f'frames_{method}.png').write_bytes(data.tobytes())
-                predictions.append({'method':method,'frames':k,'video_id':r['video_id'],'actual':r['label'],'predicted':classes[pred[-1]],'confidence':float(p.max()),'timestamps_sec':' '.join(f'{v:.2f}' for v in ts)})
+                predictions.append({'method':method,'frames':k,'video_id':r['video_id'],'actual':r['label'],'predicted':classes[pred[-1]],'confidence':float(p.max()),'true_class_probability':float(p[y[i]]),'timestamps_sec':' '.join(f'{v:.2f}' for v in ts)})
             pr,re,f1,_=precision_recall_fscore_support(y[test],pred,labels=np.arange(len(classes)),average='macro',zero_division=0)
-            result={'method':method,'frames':k,'val_f1':vf,'f1':float(f1),'accuracy':float(accuracy_score(y[test],pred)),'precision':float(pr),'recall':float(re),'top3':float(np.mean(top)),'latency_ms':float(np.mean(timings)),'latency_p95_ms':float(np.percentile(timings,95)),'gpu_memory_mib':max(peaks) if peaks else None,'candidate_frames':float(np.mean(candidates)),'cnn_frames':float(np.mean(cnn)),'test_videos':len(test)}
+            result={'method':method,'frames':k,'val_f1':vf,'f1':float(f1),'accuracy':float(accuracy_score(y[test],pred)),'precision':float(pr),'recall':float(re),'top3':float(np.mean(top)),'log_loss':float(np.mean(losses)),'latency_ms':float(np.mean(timings)),'latency_p95_ms':float(np.percentile(timings,95)),'gpu_memory_mib':max(peaks) if peaks else None,'candidate_frames':float(np.mean(candidates)),'cnn_frames':float(np.mean(cnn)),'test_videos':len(test)}
             results.append(result); confusions[f'{method}_{k}']=confusion_matrix(y[test],pred,labels=np.arange(len(classes))).tolist()
             write_csv(out/'results.csv',results); write_csv(out/'predictions.csv',predictions)
             log(f'F1={f1:.3f}; Latency={result["latency_ms"]:.1f} мс; CNN={result["cnn_frames"]:.1f}')
     best=max(results,key=lambda r:(r['val_f1'],-r['latency_ms']))
     # Practical recommendation: fastest among configurations within 0.02 validation F1 of best.
     choice=min((r for r in results if r['val_f1']>=best['val_f1']-.02),key=lambda r:(r['latency_ms'],r['cnn_frames']))
-    meta={'date':datetime.now().isoformat(timespec='seconds'),'device':str(device),'hardware':torch.cuda.get_device_name(device) if device.type=='cuda' else 'CPU','pretrained':pretrained,'smoke':smoke,'epochs':epochs,'classes':classes,'train':len(train),'validation':len(val),'test':len(test),'best':best,'choice':choice,'confusions':confusions,'torch':torch.__version__,'opencv':cv2.__version__,'manifest':str(manifest)}
+    meta={'architecture':'bigru_v1','date':datetime.now().isoformat(timespec='seconds'),'device':str(device),'hardware':torch.cuda.get_device_name(device) if device.type=='cuda' else 'CPU','pretrained':pretrained,'smoke':smoke,'epochs':epochs,'classes':classes,'train':len(train),'validation':len(val),'test':len(test),'best':best,'choice':choice,'confusions':confusions,'torch':torch.__version__,'opencv':cv2.__version__,'manifest':str(manifest)}
     (out/'summary.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
     from report import plots, make_report
     plots(out,results,meta); make_report(out/'Отчет_по_результатам.docx',out)

@@ -1,10 +1,20 @@
 """Synthetic functional test ONLY: not a HowTo100M quality benchmark."""
 from pathlib import Path
-import tempfile, cv2, numpy as np
-from experiment import METHODS, COUNTS, select, motion_scores, semantic_scores, run, write_csv
+import tempfile, cv2, numpy as np, torch
+from experiment import FrameClassifier, METHODS, COUNTS, select, motion_scores, semantic_scores, run, write_csv
 
 
 def main():
+    torch.manual_seed(42)
+    model = FrameClassifier(3).eval()
+    with torch.inference_mode():
+        for k in COUNTS:
+            frames = torch.randn(2, k, 576)
+            logits = model(frames)
+            assert logits.shape == (2, 3)
+            # Reversal preserves both old temporal averages.
+            assert not torch.allclose(logits, model(frames.flip(1)))
+            torch.testing.assert_close(logits[:1], model(frames[:1]))
     rng=np.random.default_rng(42)
     for k in COUNTS:
         for method in METHODS:
@@ -25,6 +35,7 @@ def main():
         write_csv(root/'manifest.csv',rows)
         out=Path(__file__).resolve().parent/'smoke_results'
         results=run(root/'manifest.csv',out,epochs=1,device_name='cpu',pretrained=False,log=lambda x:print(x,flush=True),smoke=True)
+        assert all(np.isfinite(r['log_loss']) and r['log_loss'] >= 0 for r in results)
         assert len(results)==20 and all(r['gpu_memory_mib'] is None for r in results)
         assert all(r['cnn_frames']==64 if r['method']=='Semantic' else r['cnn_frames']==r['frames'] for r in results)
         print('PASS: 20 complete synthetic CPU experiments',flush=True)

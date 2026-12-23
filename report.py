@@ -13,7 +13,8 @@ from docx.oxml.ns import qn
 
 def plots(out,results,meta):
     out=Path(out)
-    for key,title,name in [('f1','Macro F1 на тестовой выборке','f1'),('top3','Top-3 Accuracy','top3'),('latency_ms','Среднее время обработки видео, мс','latency'),('gpu_memory_mib','Пиковая выделенная GPU-память, МиБ','gpu_memory'),('cnn_frames','Среднее число кадров, обработанных CNN','cnn_frames')]:
+    for key,title,name in [('f1','Macro F1 на тестовой выборке','f1'),('top3','Top-3 Accuracy','top3'),('log_loss','Log Loss на тестовой выборке','log_loss'),('latency_ms','Среднее время обработки видео, мс','latency'),('gpu_memory_mib','Пиковая выделенная GPU-память, МиБ','gpu_memory'),('cnn_frames','Среднее число кадров, обработанных CNN','cnn_frames')]:
+        if not any(r.get(key) is not None for r in results) and key == 'log_loss': continue
         fig,ax=plt.subplots(figsize=(7,3.8))
         for method in dict.fromkeys(r['method'] for r in results):
             rs=[r for r in results if r['method']==method and r[key] is not None]
@@ -69,11 +70,13 @@ def make_report(path, results_dir=None):
     def fmt(x, n=3):
         return f'{float(x):.{n}f}' if x not in ('', None) else 'Н/Д'
     # Перестраиваем графики по данным текущего запуска, а не старым PNG.
-    numeric = [dict(r, frames=int(r['frames']), **{k: float(r[k]) if r.get(k) not in ('', None) else None for k in ('f1','top3','latency_ms','gpu_memory_mib','cnn_frames')}) for r in rows]
+    numeric = [dict(r, frames=int(r['frames']), **{k: float(r[k]) if r.get(k) not in ('', None) else None for k in ('f1','top3','log_loss','latency_ms','gpu_memory_mib','cnn_frames')}) for r in rows]
     plots(out, numeric, meta)
     h('1 Результаты работы и тестирования системы')
     p(('Синтетический функциональный тест (не HowTo100M). ' if meta['smoke'] else 'Результаты получены на видеовыборке основного эксперимента. ') + f"Устройство: {meta['hardware']}; эпох: {meta['epochs']}; train/val/test: {meta['train']}/{meta['validation']}/{meta['test']}. Классы: {', '.join(meta['classes'])}.")
     sub('1.1 Сравнение конфигураций')
+    if meta.get('architecture') == 'bigru_v1':
+        p('Для каждого кадра MobileNetV3 извлекает 576 признаков. Двунаправленная GRU обрабатывает их в хронологическом и обратном порядке. Классификатор выдаёт один прогноз на видео.')
     table(['Метод','k','F1 val','F1 test','Acc.','Top-3','мс','GPU МиБ','CNN'], [[r['method'],r['frames'],fmt(r['val_f1']),fmt(r['f1']),fmt(r.get('accuracy')),fmt(r.get('top3')),fmt(r['latency_ms'],1),fmt(r['gpu_memory_mib'],1),fmt(r['cnn_frames'],1)] for r in rows])
     center('Таблица 1 — Сравнение конфигураций')
     p('Accuracy — доля правильных первых прогнозов. Top-3 Accuracy — доля видео, истинный класс которых входит в три наиболее вероятных прогноза. При числе классов не более трёх Top-3 не позволяет различать качество конфигураций.')
@@ -92,6 +95,9 @@ def make_report(path, results_dir=None):
     sub('1.2 Графики результатов')
     for name, caption in [('f1','Зависимость F1 от числа кадров'),('latency','Зависимость задержки от числа кадров'),('gpu_memory','Пиковая память GPU'),('cnn_frames','Число обработанных CNN кадров'),('top3','Зависимость Top-3 Accuracy от числа кадров')]:
         picture(name, caption)
+    if selected.get('log_loss'):
+        p(f"Log Loss учитывает вероятность истинного класса для каждого видео. Чем меньше значение, тем лучше. Для рекомендованной конфигурации оно равно {fmt(selected['log_loss'], 4)}.")
+        picture('log_loss', 'Зависимость Log Loss от числа кадров')
     sub('1.3 Матрица ошибок')
     picture('confusion', f"Матрица ошибок: {choice['method']}, k = {choice['frames']}")
     cm = np.asarray(meta['confusions'][f"{choice['method']}_{choice['frames']}"])

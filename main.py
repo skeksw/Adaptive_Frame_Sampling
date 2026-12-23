@@ -38,8 +38,8 @@ class App(tk.Tk):
         ttk.Label(opt2,text='Эпохи').pack(side='left'); ttk.Entry(opt2,textvariable=self.epochs,width=6).pack(side='left',padx=6); ttk.Label(opt2,text='Устройство').pack(side='left'); ttk.Combobox(opt2,textvariable=self.device,values=['auto','cuda','cpu'],state='readonly',width=8).pack(side='left',padx=6)
         self.start=ttk.Button(opt2,text='Запустить все 20 опытов',command=self.start_run); self.start.pack(side='left',padx=8); ttk.Button(opt2,text='Открыть результаты',command=self.open_out).pack(side='left')
         ttk.Label(main,text='Uniform / Random / Motion / Semantic × 4 / 8 / 16 / 32 / 64 кадров').pack(anchor='w')
-        columns=('method','frames','f1','latency','gpu','cnn'); self.tree=ttk.Treeview(main,columns=columns,show='headings',height=7)
-        for c,title in zip(columns,['Метод','Кадры','F1 macro','Latency, мс','GPU, МиБ','CNN-кадры']): self.tree.heading(c,text=title); self.tree.column(c,width=120,anchor='center')
+        columns=('method','frames','f1','log_loss','latency','gpu','cnn'); self.tree=ttk.Treeview(main,columns=columns,show='headings',height=7)
+        for c,title in zip(columns,['Метод','Кадры','F1 macro','Log Loss ↓','Latency, мс','GPU, МиБ','CNN-кадры']): self.tree.heading(c,text=title); self.tree.column(c,width=120,anchor='center')
         self.tree.pack(fill='both',expand=True,pady=5)
         self.log=tk.Text(main,height=8,wrap='word',font=('Consolas',10),state='disabled'); self.log.pack(fill='both',expand=True)
         self.after(150,self.poll)
@@ -75,7 +75,7 @@ class App(tk.Tk):
                 typ,value=data
                 if typ=='manifest': self.manifest.set(str(value))
                 else:
-                    for r in value: self.tree.insert('', 'end',values=(r['method'],r['frames'],f'{r["f1"]:.3f}',f'{r["latency_ms"]:.1f}',f'{r["gpu_memory_mib"]:.1f}' if r['gpu_memory_mib'] is not None else 'Н/Д',f'{r["cnn_frames"]:.1f}'))
+                    for r in value: self.tree.insert('', 'end',values=(r['method'],r['frames'],f'{r["f1"]:.3f}',f'{r["log_loss"]:.4f}',f'{r["latency_ms"]:.1f}',f'{r["gpu_memory_mib"]:.1f}' if r['gpu_memory_mib'] is not None else 'Н/Д',f'{r["cnn_frames"]:.1f}'))
                 self.append('Операция завершена.')
         except queue.Empty: pass
         self.after(150,self.poll)
